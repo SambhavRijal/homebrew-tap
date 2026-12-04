@@ -1,6 +1,6 @@
 cask "pocketknife" do
   version "0.1.0"
-  sha256 "e8e875d335e9823bb4ea9d4f46a9e370fbdb0795a2cc1127d5892d9480fb14c0"
+  sha256 "26a8f432880c70442b17f00df946c488f34cae23609113dfe5e7334c0cc5fc86"
 
   url "https://github.com/SambhavRijal/pocketknife/releases/download/v#{version}/Pocketknife-#{version}.zip"
   name "Pocketknife"
@@ -19,7 +19,7 @@ cask "pocketknife" do
   postflight_steps do
     on_macos do
       run "/usr/bin/xattr",
-          args: ["-dr", "com.apple.quarantine", "#{appdir}/Pocketknife.app"],
+          args: ["-dr", "com.apple.quarantine", "{{appdir}}/Pocketknife.app"],
           must_succeed: false
     end
   end
