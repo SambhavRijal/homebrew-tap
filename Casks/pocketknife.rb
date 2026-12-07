@@ -1,6 +1,6 @@
 cask "pocketknife" do
-  version "0.1.2"
-  sha256 "97f8921132a088aa010efc69cdf06619fb0562241bf1d087abff446ad2c6c6d3"
+  version "0.1.3"
+  sha256 "b98932876dbf91724a642e464280e481f6071e8ed69f1fafa93cf1529b0cfab7"
 
   url "https://github.com/SambhavRijal/pocketknife/releases/download/v#{version}/Pocketknife-#{version}.zip"
   name "Pocketknife"
